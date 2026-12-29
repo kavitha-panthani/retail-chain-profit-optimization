@@ -173,9 +173,9 @@ The Tableau Store Performance dashboard identifies stores with high stockout los
 
 ## Project Screenshots
 
-### Cleaned Sales Transactions Data
+### Cleaned Sales Transaction Data
 
-![Cleaned Sales Transactions Data](Screenshots/01_Cleaned_Sales_Transactions_Data.png)
+![Cleaned Sales Transaction Data](Screenshots/01_Cleaned_Sales_Transaction_Data.png)
 
 ### Data Quality Report
 
